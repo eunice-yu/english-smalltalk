@@ -51,7 +51,7 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;padding:6px 0
 <header>
 <h1>☕ Daily English Small Talk</h1>
 <p>Maya &amp; Sam의 매일 영어 대화. <b>Day 1, Day 2는 무료</b>로 열려 있어요.<br>
-결제하면 하루에 한 개씩 새 레슨이 열리고, 끝낸 레슨은 Clear로 표시할 수 있어요.</p>
+월 9,900원 구독하면 하루에 한 개씩 새 레슨이 열리고, 끝낸 레슨은 Clear로 표시할 수 있어요.</p>
 <div class="progress">
   <span id="progText">불러오는 중…</span>
   <div class="bar"><i id="progBar" style="width:0%"></i></div>
@@ -116,8 +116,8 @@ function render(){
       <h2>${esc(topicOf(l))}</h2>${done?'<span class="done">✓ Clear</span>':''}`;
     if(!open){
       return `<article class="lesson locked">${head}
-        <div class="lockbox"><p>🔒 이 레슨은 결제 후 하루 한 개씩 열려요.<br>음성 + 스크립트 해석 + Key Expressions + 예시 답변까지 한 묶음이에요.</p>
-        <button class="paybtn" onclick="paywall()">결제하고 시작하기</button></div></article>`;
+        <div class="lockbox"><p>🔒 이 레슨은 월 9,900원 구독 후 하루 한 개씩 열려요.<br>음성 + 스크립트 해석 + Key Expressions + 예시 답변까지 한 묶음이에요.</p>
+        <button class="paybtn" onclick="paywall()">월 9,900원 구독 시작하기</button></div></article>`;
     }
     return `<article class="lesson${done?' cleared':''}">${head}${lessonBody(l)}
       <button class="clearbtn${done?' on':''}" onclick="toggleClear(${day})">${done?'✓ Clear 완료! (다시 누르면 취소)':'오늘 레슨 Clear 하기'}</button>
