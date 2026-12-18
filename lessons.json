@@ -1763,7 +1763,11 @@
    "Sam: Good luck. And save me a couple, alright? I will bring the milk tomorrow.",
    "Maya: Deal. Come by around noon, and I will have warm cookies waiting for you."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever baked cookies or something sweet from scratch? How did it go?",
+   "Is there a family recipe, like a grandmother's recipe card, that is special to you?",
+   "What do you enjoy most about making something with your own hands instead of buying it?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 토요일 저녁 전화 — Maya가 할머니의 오래된 레시피 카드로 처음 초콜릿칩 쿠키를 처음부터 직접 굽고, 반죽이 차가워지는 동안 조언을 구하려고 Sam에게 전화한다.",
@@ -1815,7 +1819,11 @@
     "example": "Those cookies look great. Save me a couple!"
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I baked chocolate chip cookies from scratch last winter, and my whole kitchen smelled amazing. They were a little lopsided, but they tasted wonderful.",
+   "My grandmother's soup recipe is very special to me. Making it always reminds me of visiting her house when I was young.",
+   "I enjoy how relaxing it feels, and the result tastes better because I made it myself. Even small mistakes become funny stories later."
+  ]
  },
  {
   "date": "2026-11-27",
@@ -1843,7 +1851,11 @@
    "Sam: You had me at turkey sandwich. I will bring the cranberry sauce. See you at noon?",
    "Maya: Noon it is. And Sam, do not let me near my laptop after lunch. My wallet needs a break."
   ],
-  "questions": [],
+  "questions": [
+   "Do you enjoy big sale days like Black Friday, or do you prefer to avoid the crowds?",
+   "Have you ever bought something on impulse and regretted it later? What was it?",
+   "Do you have a rule, like sleeping on it, before buying something you want?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 금요일 아침 전화 — 추수감사절 다음 날, Maya가 눈여겨보던 겨울 부츠를 위해 블랙프라이데이 인파를 뚫고 나갈지 고민하고, Sam이 온라인 주문을 설득하며, 남은 칠면조 샌드위치 점심에 합의한다.",
@@ -1893,7 +1905,11 @@
     "example": "You had me at free coffee."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I prefer shopping online on sale days because the crowds at the mall are too much for me. I can compare prices at home with a cup of coffee.",
+   "Yes, I once bought a fancy candle and a scarf I did not need just because they were on sale. Now I try to wait a day before buying extras.",
+   "I try to sleep on it before buying anything that is not essential. If I still want it the next morning, it is probably a good purchase."
+  ]
  },
  {
   "date": "2026-11-26",
@@ -1921,7 +1937,11 @@
    "Sam: Deal. But I have a feeling it is going to go great. Happy Thanksgiving, Maya.",
    "Maya: Happy Thanksgiving! And wish me luck with the potatoes."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever brought a dish to a potluck or a party? What did you make?",
+   "What is a dish you feel confident cooking for other people, and what is one you would never risk?",
+   "When you cook something new, do you follow a recipe carefully or wing it?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 목요일 저녁 전화 — Maya가 회사 추수감사절 포트럭에 매시드 포테이토를 가져가기로 신청하고, 요리 팁과 감자 5파운드, 격려를 구하려고 Sam에게 전화한다.",
@@ -1971,7 +1991,11 @@
     "example": "Everyone will be watching. No pressure, right?"
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I brought mashed potatoes to an office potluck once, and I was nervous the whole time. Luckily, people loved them and asked for the recipe.",
+   "I feel confident making pasta, because I have made it many times. I would never risk baking a cake for a party, since desserts can go wrong so easily.",
+   "I follow a recipe carefully the first time, especially with baking. Once I know the dish well, I start changing things a little."
+  ]
  },
  {
   "date": "2026-11-25",
@@ -2001,7 +2025,11 @@
    "Sam: That is the hardest part. And if you need help carrying those bags tomorrow, I am around.",
    "Maya: Deal. And Sam? Do not look in my closet next time you visit. It is a work in progress."
   ],
-  "questions": [],
+  "questions": [
+   "When was the last time you cleaned out your closet, and how did it feel afterwards?",
+   "Is it hard for you to let go of clothes or things you have not used in years? Why?",
+   "Have you ever found something you thought you had lost while cleaning or organizing?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 수요일 저녁 전화 — Maya가 드디어 넘치는 옷장을 정리하며 옷을 보관, 기부, 고민 더미로 나누고, 오래된 데님 재킷과 잃어버렸던 좋아하는 스카프를 찾는다. Sam이 몇 년 동안 입지 않은 물건들을 놓아주라고 설득한다.",
@@ -2053,7 +2081,11 @@
     "example": "My apartment is still a work in progress."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I cleaned out my closet last spring and donated two big bags of clothes. Afterwards, getting dressed in the morning became so much easier.",
+   "It is hard for me, especially with things that remind me of trips or people. But if I have not worn something in two years, I try to let it go.",
+   "Yes, I found my favourite scarf at the back of a drawer after thinking I had lost it. It felt like getting a small gift from my past self."
+  ]
  },
  {
   "date": "2026-11-24",
@@ -2084,7 +2116,11 @@
    "Maya: I will. Wish me luck, Sam. Saturday, ten o'clock, new hair, new me.",
    "Sam: You do not need luck. You are going to love it."
   ],
-  "questions": [],
+  "questions": [
+   "Is there something you have been putting off for a long time, like a haircut or an appointment?",
+   "Have you ever taken the plunge and tried a completely new hairstyle? How did it feel?",
+   "When you try something new, do you worry about it a lot first, or do you just go for it?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 화요일 저녁 전화 — 두 달 동안 미루던 Maya가 드디어 역 근처 단골 미용실에 머리 자르는 예약을 했고, Sam이 결심하고 앞머리에 도전해보라고 설득한다. Sam도 자기도 머리 자를 때가 지났다고 인정한다.",
@@ -2137,7 +2173,11 @@
     "example": "I'm overdue for a haircut. It's been six months."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "Yes, I kept putting off getting a haircut for two months because I was too busy. When I finally booked it, I wondered why I had waited so long.",
+   "I tried bangs once after thinking about it for years. I was nervous at first, but I ended up loving them, and it felt like a fresh start.",
+   "I usually worry about it for a while first. But once I decide, I feel relieved, and I remind myself that most things can be changed later."
+  ]
  },
  {
   "date": "2026-11-23",
@@ -2164,7 +2204,11 @@
    "Maya: Pasta water, got it. Okay, I am hanging up now. If this works, I am making it every Monday. If it does not work, I am blaming you.",
    "Sam: Fair enough. Text me a photo when it is done. Good luck, chef."
   ],
-  "questions": [],
+  "questions": [
+   "After a long, tiring day, do you usually cook, order takeout, or just wing it with what is in the fridge?",
+   "What is an easy meal you can make without following a recipe?",
+   "Are you someone who follows recipes exactly, or do you like to improvise in the kitchen?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 월요일 저녁 전화 — 하루 종일 연속 회의로 지친 Maya는 레시피를 따를 힘이 없지만 또 배달 음식을 먹고 싶지는 않다. Sam이 냉장고에 있는 재료로 간단한 파스타를 만들며 그냥 즉흥적으로 해보라고 설득한다.",
@@ -2213,7 +2257,11 @@
     "example": "\"If it fails, it's your fault.\" \"Fair enough.\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "After a long day, I usually wing it with whatever is in the fridge. Ordering takeout too often gets expensive, and cooking something simple is not that hard.",
+   "Pasta with garlic, tomatoes, and cheese is my go-to meal. It takes about fifteen minutes and always tastes good.",
+   "I used to follow recipes exactly, but now I improvise more. It is more fun, and I have learned that most dishes are quite forgiving."
+  ]
  },
  {
   "date": "2026-11-22",
@@ -2240,7 +2288,11 @@
    "Maya: Deal! I am so glad you said yes. I already feel better just thinking about it. See you Sunday morning, nine thirty, warm coat, good shoes, and no excuses.",
    "Sam: No excuses. Now let me get back to my blanket and my tea while I still can."
   ],
-  "questions": [],
+  "questions": [
+   "Do you ever feel restless after spending the whole weekend inside? What do you do about it?",
+   "Would you join a walking group in winter, or do you prefer exercising alone?",
+   "What helps you actually follow through on a new habit, like exercising or getting outside more?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 일요일 저녁 전화 — Maya가 주말에 집 밖으로 나가기 위해 겨울 산책 모임에 신청했고, 다음 일요일 아침 첫 산책(9시 30분 공원, 이후 커피, 대안으로 핫초코 약속)에 Sam을 설득해 함께하기로 한다.",
@@ -2289,7 +2341,11 @@
     "example": "You promised to help me move, and I'm holding you to it."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "Yes, by Sunday night I often feel grumpy if I have not left the house all weekend. Even a short walk makes me feel much better.",
+   "I think I would join, because walking with other people would keep me motivated. The coffee afterwards would be a nice reward too.",
+   "Having a fixed time and people waiting for me helps a lot. If it is only up to me, I usually find an excuse to stay on the couch."
+  ]
  },
  {
   "date": "2026-11-21",
@@ -2314,7 +2370,11 @@
    "Maya: See you soon. And Sam, thank you for saying yes. Saturdays are so much better when we actually do something instead of just staying on the couch all day.",
    "Sam: Agreed. Although, just so you know, I am absolutely taking a nap after dinner."
   ],
-  "questions": [],
+  "questions": [
+   "Do you enjoy going to markets, and what do you usually buy there?",
+   "What is a meal you like to cook properly on the weekend instead of ordering takeout?",
+   "Are you the kind of person who buys more than planned when everything looks fresh and delicious?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 토요일 아침 전화 — Maya가 졸린 Sam을 설득해 함께 파머스 마켓까지 걸어가 신선한 채소와 빵을 사고, 오늘 밤 제대로 된 토요일 저녁을 요리하기로 한다(구운 토마토 수프, 레몬 타르트, 미끼인 시나몬 롤과 커피).",
@@ -2361,7 +2421,11 @@
     "example": "Just so you know, I'm leaving early today."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I love going to the farmers market on Saturday mornings. I usually buy fresh vegetables, good bread, and sometimes flowers for the table.",
+   "I like making a big pot of tomato soup with crusty bread. It takes a little time, but it makes the whole house smell wonderful.",
+   "Definitely. Last time I went for eggs and came home with carrots, cheese, and a lemon tart. Everything just looks too good to leave behind."
+  ]
  },
  {
   "date": "2026-11-20",
@@ -2385,7 +2449,11 @@
    "Sam: Guilty as charged. Deal. Phones away, full attention, no pausing every five minutes. See you at seven thirty. I will even wear my fuzzy socks.",
    "Maya: Perfect. I will have the popcorn ready. Best Friday night in ages, and neither of us even has to leave the house."
   ],
-  "questions": [],
+  "questions": [
+   "What does your perfect Friday night at home look like?",
+   "What kind of movies do you enjoy watching with friends, and do you have a favourite snack for movie night?",
+   "Do you have any rules for movie night, like putting phones away?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 금요일 저녁 전화 — Maya가 추위 속으로 나가는 대신 자기 집에서 아늑한 영화 밤을 보내자고 Sam을 설득해요. 코미디를 고르고, 진짜 냄비 팝콘, 진저에일, 초콜릿 프레첼을 계획하고, 휴대폰 금지 규칙에 동의해요.",
@@ -2431,7 +2499,11 @@
     "example": "\"Your blanket is tiny.\" \"Rude, but fair.\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "My perfect Friday night is staying home in comfortable clothes, watching a funny movie, and eating popcorn on the couch. After a long week, I do not want to go anywhere.",
+   "I like light comedies because they help me relax. My favourite movie snack is popcorn with something sweet, like chocolate-covered pretzels.",
+   "Yes, we put our phones in another room during the movie. Otherwise someone always misses the best scene while checking messages."
+  ]
  },
  {
   "date": "2026-11-19",
@@ -2454,7 +2526,11 @@
    "Maya: Deal. And Sam? Thanks for always reminding me to dress for the weather. Without you, I would probably try to face a snowstorm in a denim jacket.",
    "Sam: That is what friends are for. See you Saturday, snow boots and all."
   ],
-  "questions": [],
+  "questions": [
+   "Do you like the first snow of the season, or do you prefer warmer weather?",
+   "How do you usually bundle up when it gets really cold outside?",
+   "What is your favourite thing to do on a snowy day?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 목요일 저녁 전화 — 토론토에 시즌 첫눈이 내리기 시작할 때 Maya가 Sam에게 전화해요. 그녀는 가벼운 재킷을 입고 밖에 있다가 당했고, 핫초콜릿과 함께하는 눈 오는 토요일 산책을 계획해요.",
@@ -2499,7 +2575,11 @@
     "example": "\"Thanks for reminding me.\" \"That's what friends are for.\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I actually love the first snow because everything looks quiet and white. But after a few weeks, I start missing the warm weather.",
+   "I wear a long padded coat, a scarf, gloves, and a hat. If I forget my hat, my ears hurt almost right away.",
+   "I like going for a short walk in the snow and then coming home for hot chocolate. It feels cozy, especially with marshmallows on top."
+  ]
  },
  {
   "date": "2026-11-18",
@@ -2520,7 +2600,11 @@
    "Sam: Then let us try again together. What if we do it on Saturday morning? I will bring the flour, you bring the enthusiasm, and we will actually leave it in the oven long enough this time. We could even pick up some good butter and jam at the farmers market first.",
    "Maya: That sounds perfect. And this time, I promise I will not open the oven every five minutes to check on it. I will set a timer, step away, and trust the process. If it works, we will have fresh bread for lunch. If it does not, well, we will have another funny story."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever tried baking bread or something else from scratch? How did it turn out?",
+   "What is a funny cooking mistake you have made, and what did you learn from it?",
+   "Is there a recipe you would like to try making at home someday?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 수요일 저녁 대화 — Maya가 집에서 첫 빵 한 덩이를 구우려고 시도했는데 웃기게 잘못됐고, 토요일에 함께 다시 시도하기로 계획해요.",
@@ -2563,7 +2647,11 @@
     "example": "Set a timer, step away, and trust the process."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I tried baking bread once, and it came out looking beautiful but the middle was still raw. I took it out of the oven too early because I got nervous.",
+   "I once added salt instead of sugar to my coffee, which was a terrible surprise. Now I always check the label before I pour anything.",
+   "I would love to try making cinnamon rolls at home. They look complicated, but fresh warm rolls with coffee sound amazing."
+  ]
  },
  {
   "date": "2026-11-17",
@@ -2585,7 +2673,11 @@
    "Maya: I panicked and said I was probably just staying home and doing laundry. Very boring, very believable. She bought it, I think. Anyway, can you come early on Saturday and help me set the table? And maybe bring some candles? I want it to feel special, but not like I tried too hard, you know?",
    "Sam: Of course, I will come at five and help with everything. And do not worry, it is going to be great. Alex is going to walk in, see all her friends, smell the garlic pasta, and forget all about the fact that you planned the whole thing in four days."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever planned a surprise party or dinner for a friend? How did it go?",
+   "If you were cooking dinner for six people, what dish would you make, and why?",
+   "Are you good at keeping secrets, or do you sometimes almost slip and tell?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 화요일 저녁 커피 재회 — Maya가 친구 Alex를 위한 작은 깜짝 생일 저녁을 계획하고 있다고 Sam에게 말하고, 메뉴, 초대 명단, 케이크를 함께 정해요.",
@@ -2629,7 +2721,11 @@
     "example": "I said I was doing laundry, and she bought it."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "Yes, I planned a surprise birthday dinner for my sister last year. It was stressful, but seeing her face when she walked in made it all worth it.",
+   "I would make pasta with a simple tomato sauce, because it is easy to cook for a group and almost everyone likes it. I would buy a cake for dessert instead of baking one.",
+   "I am usually pretty good at keeping secrets, but I almost slipped once when my friend asked me directly. I had to make up a boring excuse on the spot."
+  ]
  },
  {
   "date": "2026-11-16",
@@ -3196,7 +3292,11 @@
    "Sam: Soup on Wednesday, a walk on Tuesday. Look at us, becoming proper grown-ups. Alright, I am heading home now. Same time tomorrow?",
    "Maya: Same time tomorrow. Enjoy the rest of your walk, Sam."
   ],
-  "questions": [],
+  "questions": [
+   "How do you usually start your Monday mornings, and is there anything you would like to change about them?",
+   "Is there a small morning habit, like a short walk or a cup of tea, that helps you feel calm and clear-headed?",
+   "What is one small, simple plan you are looking forward to this week?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 월요일 아침 리셋 — Sam은 쌀쌀한 가을 아침 공원에서 산책 중이고, Maya가 전화해요. 한 주를 천천히 시작하는 것, 새로운 아침 산책 습관, 수요일에 함께 요리하자는 작은 계획을 이야기해요.",
@@ -3241,7 +3341,11 @@
     "example": "It's getting late, so I'm heading home now."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I usually start my Mondays in a rush, checking my phone before I even get out of bed. I would love to slow down a little and start the week more calmly.",
+   "Yes, a short walk around my neighbourhood really helps. The fresh air clears my head, and I feel much more awake afterwards.",
+   "I am looking forward to cooking a big pot of soup on Wednesday evening. It is simple, but it makes the middle of the week feel cozy."
+  ]
  },
  {
   "date": "2026-11-08",
@@ -3264,7 +3368,11 @@
    "Sam: Deal. You bring the gossip, I will bring the bread, and we will pretend we are not checking our phones every five minutes.",
    "Maya: Agreed. Welcome home, Sam. I missed this."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever come home after a long time away? What did you miss the most?",
+   "Is there a dish from home that you start craving when you travel?",
+   "Do you have a regular place or routine you share with a good friend?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 동네 카페에서의 일요일 아침 재회 — Sam이 석 달 만에 집으로 돌아왔고, Maya는 커피를 마시며 그를 맞이해요. 그가 놓친 것들, 할머니의 수프, 매주 일요일 만나자는 계획을 이야기해요.",
@@ -3309,7 +3417,11 @@
     "example": "We're meeting at nine tomorrow. No excuses this time!"
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "After three months away, I missed my Sunday routine the most — sleeping in, fresh bread from the bakery, and wandering with no plan at all.",
+   "Yes, I dreamed about my grandmother's soup while I was travelling. She never gives me the full recipe, so I just have to keep practising.",
+   "My friend and I meet at the same café, same corner table, every Sunday morning. It feels like no time has passed at all."
+  ]
  },
  {
   "date": "2026-11-07",
@@ -3331,7 +3443,11 @@
    "Maya: That sounds like the perfect plan. And tomorrow you will feel like yourself again. Want me to come over later with soup? Real soup, from the place down the street, not something I attempt to cook myself.",
    "Sam: Yes, please. Soup and an early night. That is exactly what I need."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever had jet lag after a long flight? How did you deal with it?",
+   "What is the first food you want after coming home from a trip?",
+   "What does a gentle, slow day look like for you when you are tired?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 긴 비행으로 집에 돌아온 뒤의 토요일 아침 — Sam은 시차 때문에 새벽 3시에 말똥말똥 깨어 있고, Maya는 느긋한 아침, 동네 빵집까지의 산책, 여유로운 하루 계획을 함께 이야기해요.",
@@ -3375,7 +3491,11 @@
     "example": "I need a quiet weekend to catch up on sleep."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I once woke up at three in the morning, wide awake, after a long flight. I made tea and watched the street slowly wake up instead of fighting it.",
+   "Fresh bread from the bakery, every time. I bought way too much last time and ate a cinnamon roll on the walk home.",
+   "A slow day means a proper breakfast, a short walk for sunlight, and a nap in the afternoon. No big plans and no rushing around."
+  ]
  },
  {
   "date": "2026-11-06",
@@ -3397,7 +3517,11 @@
    "Maya: Deal. And you have to promise me one thing. If it goes wrong again, you are not allowed to say \"I told you so.\" You can think it, but you can't say it.",
    "Sam: No promises. But I'll bring dessert, so it'll be worth it either way."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever tried a new recipe that went completely wrong? What happened?",
+   "When cooking fails, what is your plan B?",
+   "Do you follow recipes exactly, or do you change ingredients as you go?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 집에서 보내는 금요일 밤 — Maya가 영상에서 찾은 완전히 새로운 레시피를 시도하고, Sam이 도우러 오고, 요리가 가장 재미있는 방식으로 엉망이 된다. 결국 배달 음식을 시키고 토요일 파머스 마켓 계획을 세운다.",
@@ -3441,7 +3565,11 @@
     "example": "If it goes wrong again, no \"I told you so.\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I tried a recipe from a video and my sauce turned a confident grey. The kitchen smelled amazing, but the food looked like a science experiment.",
+   "My plan B is always takeout from the place on the corner. We eat dumplings straight out of the box and pretend the grey sauce never happened.",
+   "I usually change one or two ingredients and then blame the recipe. Next time, I promised myself no shortcuts."
+  ]
  },
  {
   "date": "2026-11-05",
@@ -3462,7 +3590,11 @@
    "Sam: Deal. And I'll bring the book next time. Or at least I'll carry it here. That's basically the same thing, right?",
    "Maya: Sure, Sam. That's exactly the same thing."
   ],
-  "questions": [],
+  "questions": [
+   "Do you have a favourite café where the staff know your order?",
+   "When the weather gets cold, do you become a stay-inside person or do you still go out?",
+   "What small weekly tradition would you like to start with a friend?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 좋아하는 카페에서의 추운 11월 아침 — Maya와 Sam이 커피, 느긋한 시작, 사람 구경, 그리고 새로운 목요일 전통을 위해 만난다.",
@@ -3505,7 +3637,11 @@
     "example": "We meet here every Thursday, no excuses."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "Yes, there is a little café near my place where the barista just asks, 'The usual?' It makes me feel looked after, even in the middle of the city.",
+   "I still go out, but I need a reason, like hot chocolate at the end of a walk. Otherwise, I am on the couch with a blanket and a book.",
+   "I would love to meet a friend for coffee every Thursday morning. No excuses — just a slow start and one good story each."
+  ]
  },
  {
   "date": "2026-11-04",
@@ -3528,7 +3664,11 @@
    "Sam: Wow, that got deep for a Wednesday morning. But you're right. And you know what? When the suitcase is finally packed, I'm taking you out for noodles to celebrate. The good place, not the sad one near the station.",
    "Maya: Deal. Now hand me that jacket. The one with the broken zipper. We're not keeping a jacket that doesn't close, Sam. Even I have limits."
   ],
-  "questions": [],
+  "questions": [
+   "Is it easy or hard for you to give away clothes you no longer wear?",
+   "Do you keep anything for sentimental reasons, even if it is old or broken?",
+   "What is your rule for deciding what to keep and what to let go?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 수요일 아침 — Maya가 큰 여행 전에 Sam의 옷장 정리를 돕고, 두 친구가 뭘 챙기고 뭘 기부할지, 사람들이 수년간 간직하는 이상한 물건들에 대해 이야기한다.",
@@ -3573,7 +3713,11 @@
     "example": "If it makes you smile, it earns its place in the suitcase."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "It is hard for me, because I always think I might wear it again someday. But if I have not touched it in two winters, it probably belongs in the donate box.",
+   "Yes, I keep a scarf my grandmother knitted, even though she gave up halfway. It makes me smile every time I see it.",
+   "My rule is simple: if something makes me smile, it stays. If I only keep it because it was on sale, it goes."
+  ]
  },
  {
   "date": "2026-11-03",
@@ -3593,7 +3737,11 @@
    "Maya: There is always soup left, that's the whole point of soup. And yes, I'm in. Saturday, your place, rain or shine. I'll bring dessert too. Maybe something with apples, since it's that time of year.",
    "Sam: Perfect. Rainy Tuesday, a good book, a playlist, and dinner plans. Honestly, November is treating us pretty well."
   ],
-  "questions": [],
+  "questions": [
+   "Do you like rainy days, or do they ruin your plans?",
+   "Have you ever found a great book in a used bookstore? What was it?",
+   "What kind of music do you listen to on a grey morning?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 비 오는 화요일 아침 — Sam이 비를 맞고 중고 서점에서 중고 추리 소설을 찾고, 두 친구가 비 오는 날 플레이리스트와 토요일 친구들을 위한 저녁 요리 이야기를 나눈다.",
@@ -3635,7 +3783,11 @@
     "example": "\"Dinner on Saturday?\" \"I'm in.\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I actually like rainy days if I have nowhere important to be. They are perfect for reading, tea, and staying cozy inside.",
+   "I once found a beat-up mystery novel with notes in the margin. Someone had written 'I knew it!' and I had to finish it to find out why.",
+   "I listen to mellow piano and a bit of jazz in the morning. Nothing too loud — just enough to make the grey weather feel calm."
+  ]
  },
  {
   "date": "2026-11-02",
@@ -3655,7 +3807,11 @@
    "Maya: Deal. And if the yoga sticks, maybe I'll join you next week. We can be sore together. There's nothing like suffering through a class with a friend.",
    "Sam: Now that sounds like a plan. Sore, well-fed, and slightly taller. Not a bad way to start November."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever tried yoga or another new exercise because a friend talked you into it?",
+   "What small routine would you like to start this month?",
+   "What is your go-to meal when you want lunch sorted for a few days?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 11월의 첫 월요일 — Sam이 일요일 아침 요가 수업을 시도하고, 두 친구가 제대로 된 점심 요리 같은 작은 루틴으로 한 달을 시작하는 이야기를 나눈다.",
@@ -3697,7 +3853,11 @@
     "example": "With a big pot of soup, lunch is sorted for three days."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "My neighbour talked me into a Sunday yoga class, and I was sore in a good way the next morning. I might actually go again on Wednesday.",
+   "I want to start cooking proper lunches instead of eating toast over the sink. November feels perfect for soups and stews.",
+   "A big pot of lentil soup is my favourite. It tastes even better the next day, and lunch is sorted for three days."
+  ]
  },
  {
   "date": "2026-11-01",
@@ -3721,7 +3881,11 @@
    "Maya: Same idea, but with a movie instead of a book. Something light and funny, with a blanket and hot chocolate. I think we both earned a lazy Sunday evening.",
    "Sam: Definitely. Enjoy your movie, Maya — and next Sunday, let's make pancakes together. With eggs this time."
   ],
-  "questions": [],
+  "questions": [
+   "What does a perfect slow Sunday morning look like for you?",
+   "Do you get ready for the week on Sunday night, or do you just wing it on Monday?",
+   "How do you like to spend a quiet Sunday evening?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 느긋한 일요일 아침 — 팬케이크 만들기, 낙엽 속 공원 산책, 그리고 다가오는 한 주 준비하기.",
@@ -3767,7 +3931,11 @@
     "example": "\"I was just about to make soup too.\" \"Great minds think alike!\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "A perfect Sunday starts with sleeping in, slow coffee by the window, and no plans at all. Pancakes help too, even if they turn out a little flat.",
+   "I do a little of both. I make a simple soup and write a short list, just enough so Monday does not feel like a shock.",
+   "I like to curl up on the couch with a blanket, hot chocolate, and a light, funny movie. No phone, no emails, just a quiet evening."
+  ]
  },
  {
   "date": "2026-10-31",
@@ -3791,7 +3959,11 @@
    "Maya: Deal. Come over around eight, after the trick-or-treat rush. And bring the pumpkin too, if it survives the carving. We can put them side by side on the porch and see whose is scarier.",
    "Sam: You're on. Happy Halloween, Maya — try not to scare yourself with your own jack-o'-lantern tonight."
   ],
-  "questions": [],
+  "questions": [
+   "Did you celebrate Halloween this year? What did you do?",
+   "If you had to throw together a costume in five minutes, what would you be?",
+   "What is your favourite Halloween tradition — candy, costumes, or scary movies?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 할로윈 저녁 — 잭오랜턴 조각하기, 막판에 준비한 의상, 문 앞의 트릭 오어 트리터들, 그리고 으스스한 영화 밤.",
@@ -3837,7 +4009,11 @@
     "example": "\"Let's see whose pumpkin is scarier.\" \"You're on!\""
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I carved a pumpkin and put it on the porch with a candle inside. It looked a little crooked, but that is part of the charm.",
+   "I would probably wear a black dress and a witch hat. It is not the most original costume, but it works every time.",
+   "My favourite part is the trick-or-treaters. I love seeing little kids in their costumes, and I always buy way too much candy."
+  ]
  },
  {
   "date": "2026-10-30",
@@ -3856,7 +4032,11 @@
    "Sam: That sounds lovely. Let's say lunch at noon, a walk after, and if the soup turns out terrible, we just order pizza and pretend the whole thing never happened.",
    "Maya: Ha, deal. Now help me pick a good pumpkin — I have no idea what I'm looking for, and I refuse to go home with the weirdest one here."
   ],
-  "questions": [],
+  "questions": [
+   "Do you enjoy going to a farmers' market? What do you usually buy there?",
+   "Is there a new recipe you want to try this weekend?",
+   "How do you like to enjoy the autumn leaves before they disappear?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 금요일 아침 — 파머스 마켓에서 친구와 마주치고, 주말 계획, 새 호박 수프 레시피 도전, 가을 낙엽을 즐기는 공원 산책.",
@@ -3897,7 +4077,11 @@
     "example": "If the soup is terrible, we'll pretend it never happened."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I love the farmers' market on Friday mornings, even though it is always packed. I usually buy apples, fresh bread, and whatever vegetables look good.",
+   "I want to try making pumpkin soup for the first time. It could be delicious or a complete disaster, but I am willing to risk it.",
+   "I like to take a slow walk in the park when the leaves are red and gold. I try to enjoy them before the cold weather takes them away."
+  ]
  },
  {
   "date": "2026-10-29",
@@ -3917,7 +4101,11 @@
    "Maya: Perfect plan. I'll grab the popcorn and some of these cinnamon buns for Saturday, and you can be in charge of picking the first film. No backing out if it gets too scary, though.",
    "Sam: Deal. Now let's go inside before all the good buns are gone — Thursday has earned us at least that much."
   ],
-  "questions": [],
+  "questions": [
+   "Have you ever been nervous about a presentation or an important meeting? How did it go?",
+   "What small treat do you give yourself after a long, hard day?",
+   "Do you like scary movies, or do you prefer something lighthearted?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 목요일 저녁 — 동네 빵집 앞에서 친구와 마주치고, 업무 발표 이야기, 그리고 집에서 할로윈 영화 밤 계획하기.",
@@ -3959,7 +4147,11 @@
     "example": "Are we still on for movie night on Saturday?"
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "I was so nervous before my last presentation that I rehearsed my opening line all morning. Once I started, though, it flowed much better than I expected.",
+   "After a hard day, I treat myself to something from the bakery, usually a cinnamon bun. It is a small thing, but it really helps.",
+   "I prefer funny, spooky movies over properly scary ones. I love the Halloween mood, but I still want to sleep well that night."
+  ]
  },
  {
   "date": "2026-10-28",
@@ -3979,7 +4171,11 @@
    "Maya: Deal. Now come on, one more lap around the park, and then we've earned our coffee.",
    "Sam: One more lap, then coffee. Wednesday is looking up already."
   ],
-  "questions": [],
+  "questions": [
+   "Do you like going for a walk in the morning, or is it hard to drag yourself outside?",
+   "Have you ever stayed up too late because of a podcast, a show, or videos? What was it?",
+   "What is one autumn activity you would love to do before it gets really cold?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 수요일 아침 공원 산책 — 수면, 새 팟캐스트, 그리고 주말 호박밭 방문 계획.",
@@ -4021,7 +4217,11 @@
     "example": "Saturday morning, then. Let's lock it in."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "Honestly, it is hard to get up, but once I am outside, the cold air wakes me right up. I always feel better after a morning walk.",
+   "Yes, I stayed up until midnight watching cooking videos last week. I told myself 'just one more,' and suddenly an hour had passed.",
+   "I would love to visit a pumpkin patch and drink hot cider. It feels like the last proper autumn weekend before winter arrives."
+  ]
  },
  {
   "date": "2026-10-27",
@@ -4043,7 +4243,11 @@
    "Maya: Love that plan. Enjoy your afternoon, Sam — and don't let the meetings win!",
    "Sam: I'll try my best. See you tomorrow, Maya!"
   ],
-  "questions": [],
+  "questions": [
+   "What kind of food do you crave on a grey, rainy day?",
+   "Is there a small restaurant or café near you that you have been meaning to try?",
+   "What do you like to do at home on a rainy evening?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 화요일 점심시간 — 친구와 우연히 마주치고, 새 국수 가게를 가보고, 비 오는 저녁 계획 세우기.",
@@ -4087,7 +4291,11 @@
     "example": "Okay, you're selling me on it. Let's go tomorrow."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "On a rainy day, I always crave something warm and spicy, like noodle soup. It makes the whole day feel cozier.",
+   "Yes, there is a tiny noodle place around the corner from my office. I keep meaning to go, but I always end up eating a sandwich at my desk.",
+   "I like to make tea, put on a cozy sweater, and watch a warm, funny show. Rainy evenings are perfect for staying in and doing nothing."
+  ]
  },
  {
   "date": "2026-10-26",
@@ -4108,7 +4316,11 @@
    "Sam: Cheers to that. Have a great Monday, Maya!",
    "Maya: You too, Sam. See you soon!"
   ],
-  "questions": [],
+  "questions": [
+   "What is the hardest part of Monday morning for you, and what helps you get going?",
+   "What did you do last weekend that made you feel rested or happy?",
+   "What is one small goal you want to stick to this week?"
+  ],
   "has_text": true,
   "translation": [
    "주제: 월요일 아침 리셋 — 커피, 막 지난 주말, 그리고 한 주의 일상으로 천천히 돌아가기.",
@@ -4151,7 +4363,11 @@
     "example": "Small goals are the ones that actually stick."
    }
   ],
-  "sample_answers": []
+  "sample_answers": [
+   "The hardest part for me is getting out of bed when it is still dark outside. A hot cup of coffee and a short walk usually help me feel human again.",
+   "I went for a long walk and cooked a big pot of soup on Sunday. It was simple, but I felt really rested by the evening.",
+   "I want to cook at home three nights this week instead of ordering in. It is a small goal, so I think I can actually stick to it."
+  ]
  },
  {
   "date": "2026-10-25",
