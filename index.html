@@ -13,38 +13,66 @@ h1{margin:0;font-size:28px}header p{color:var(--muted);margin:6px 0 14px;line-he
 .bar{height:10px;background:var(--soft);border-radius:999px;overflow:hidden;margin-top:8px}
 .bar i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s}
 main{max-width:880px;margin:auto;padding:10px 20px 60px}
-.lesson{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;position:relative}
-.lesson.cleared{border-color:#cfe0d4;background:#fbfefc}
-.day{font-weight:700;color:var(--accent)}
-.free{display:inline-block;background:#e8f2ea;color:var(--green);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:8px}
-.expr{display:inline-block;background:#f7e8dd;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;margin-left:8px}
-.done{position:absolute;top:16px;right:16px;font-size:13px;font-weight:700;color:var(--green)}
-h2{font-size:18px;margin:8px 0 10px;line-height:1.4;padding-right:70px}
+.note{color:var(--muted);font-size:14px;line-height:1.55}
+.today{display:block;background:linear-gradient(135deg,#fdf0e4,#fbe3d3);border:1px solid #efcfb4;border-radius:16px;padding:18px;margin:14px 0;text-decoration:none;color:var(--ink)}
+.today .tag{font-size:13px;font-weight:800;color:var(--accent)}
+.today h2{margin:6px 0 4px;font-size:20px;line-height:1.4}
+.today p{margin:0;color:var(--muted);line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);position:relative;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card.cleared{border-color:#cfe0d4;background:#fbfefc}
+.card.locked{background:#fdfaf6}
+.card.istoday{border-color:var(--accent);box-shadow:0 0 0 2px #f3d9c8}
+.day{font-weight:800;color:var(--accent)}
+.date{color:var(--muted);font-size:13px;margin-left:6px}
+.chip{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:6px;vertical-align:1px}
+.chip.free{background:#e8f2ea;color:var(--green)}
+.chip.lock{background:#f1e7db;color:var(--muted)}
+.chip.done{background:var(--green);color:#fff}
+.chip.todaychip{background:var(--accent);color:#fff}
+.card h3{margin:8px 0 6px;font-size:16px;line-height:1.45}
+.expr{display:inline-block;background:#f7e8dd;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.card .go{margin-top:12px;font-size:14px;font-weight:700;color:var(--accent)}
+.card.locked .go{color:var(--muted)}
+.back{display:inline-block;color:var(--accent);font-weight:700;text-decoration:none;margin:6px 0 12px}
+.dayhead{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+.dayhead h2{margin:8px 0 0;font-size:21px;line-height:1.4}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.stepbtn{flex:1 1 auto;padding:10px 6px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.stepbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.panel h3{margin:0 0 6px;font-size:18px}
+.panel .hint{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 14px}
 audio{width:100%;margin:6px 0 10px}
-details{margin-top:8px}
-details summary{cursor:pointer;color:var(--accent);font-weight:600;padding:6px 0}
-.para{line-height:1.65;margin:12px 0 2px}.para b{color:var(--accent)}
+.para{line-height:1.65;margin:14px 0 2px}.para b{color:var(--accent)}
 .trans{line-height:1.6;margin:2px 0 12px;color:var(--muted);font-size:15px}
 .sec{background:var(--soft);border-radius:12px;padding:12px 16px;margin-top:14px}
-.sec h3{margin:2px 0 10px;font-size:15px}
-.kexpr{margin:10px 0;line-height:1.55}
+.kexpr{margin:12px 0;line-height:1.55}
 .kexpr b{color:var(--accent)}
-.kexpr .mean{color:var(--ink)}
 .kexpr .ex{display:block;color:var(--muted);font-size:14px;margin-top:2px}
-.q li{margin:12px 0;line-height:1.55}
-.ans{color:var(--muted);font-size:15px;margin-top:4px}
+.q{margin:0;padding-left:22px}
+.q li{margin:16px 0;line-height:1.55}
+.ans{color:var(--muted);font-size:15px;margin-top:6px;line-height:1.6}
 .ans b{color:var(--green);font-weight:600}
-.clearbtn{margin-top:16px;width:100%;padding:13px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
-.clearbtn.on{background:var(--green);border-color:var(--green);color:#fff}
-.locked{opacity:.92}
-.lockbox{background:var(--soft);border:1px dashed #e3cdb8;border-radius:12px;padding:16px;text-align:center;margin-top:10px}
-.lockbox p{margin:4px 0 12px;color:var(--muted);line-height:1.55}
-.paybtn{display:inline-block;padding:12px 26px;background:var(--accent);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
-.note{color:var(--muted);font-size:14px}
 .qbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .qbtn{padding:8px 14px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;font-size:14px;font-weight:600;cursor:pointer}
 .qbtn.rec{background:#c0392b;border-color:#c0392b;color:#fff}
 .myrec{margin-top:8px}.myrec audio{width:100%}
+.navbtns{display:flex;gap:10px;margin-top:14px}
+.navbtn{flex:1;padding:14px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
+.navbtn.primary{background:var(--accent);color:#fff}
+.navbtn:disabled{opacity:.35;cursor:default}
+.clearbtn{width:100%;padding:15px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:12px;font-size:17px;font-weight:800;cursor:pointer}
+.clearbtn.on{background:var(--green);border-color:var(--green);color:#fff}
+.nextday{display:block;margin-top:14px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink);line-height:1.55}
+.nextday b{color:var(--accent)}
+.lockbox{background:var(--soft);border:1px dashed #e3cdb8;border-radius:12px;padding:22px 16px;text-align:center}
+.lockbox p{margin:4px 0 14px;color:var(--muted);line-height:1.6}
+.paybtn{display:inline-block;padding:13px 28px;background:var(--accent);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
+.togglebtn{padding:8px 16px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;margin-bottom:6px}
+.togglebtn.on{background:var(--accent);color:#fff}
+footer{max-width:760px;margin:40px auto 24px;padding:20px;border-top:1px solid #ddd;color:#555;font-size:14px;line-height:1.7}
 </style>
 </head>
 <body>
@@ -52,16 +80,21 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;padding:6px 0
 <h1>☕ Daily English Small Talk</h1>
 <p>Maya &amp; Sam의 매일 영어 대화. <b>Day 1, Day 2는 무료</b>로 열려 있어요.<br>
 월 9,900원 구독하면 하루에 한 개씩 새 레슨이 열리고, 끝낸 레슨은 Clear로 표시할 수 있어요.</p>
-<div class="progress">
+<div class="progress" id="progressBox">
   <span id="progText">불러오는 중…</span>
   <div class="bar"><i id="progBar" style="width:0%"></i></div>
 </div>
 </header>
-<main id="list"><p class="note">불러오는 중…</p></main>
+<main id="app"><p class="note">불러오는 중…</p></main>
+<footer>
+<nav><a href="terms.html">이용약관</a> · <a href="privacy.html"><b>개인정보처리방침</b></a> · <a href="refund.html">환불정책</a></nav>
+<p>상호: 수하니 · 대표자: 김중혁<br>사업자등록번호: 648-02-01969 · 통신판매업 신고번호: 통신판매업 신고 준비 중<br>사업장 주소: 서울특별시 양천구 목동로 230, 104동 101호(목동, 목동현대아이파크)<br>전화: 010-9256-7998 · 이메일: yonhee.yu@gmail.com<br>개인정보 보호책임자: 유연희 · 호스팅사업자: Vercel Inc.</p>
+</footer>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
 const FREE_DAYS=2;
+const STEPS=['🎧 듣기','📖 스크립트','⭐ Key Expressions','🗣 질문 & 말하기','✅ 완료'];
 const store={
   get cleared(){try{return JSON.parse(localStorage.getItem('cleared')||'[]')}catch(e){return[]}},
   set cleared(v){localStorage.setItem('cleared',JSON.stringify(v))},
@@ -76,59 +109,150 @@ function isOpen(day){
   return day<=FREE_DAYS+1+days;
 }
 function topicOf(l){const t=l.title||'';const i=t.indexOf('—');return i>=0?t.slice(i+1).trim():t;}
+function exprOf(l){return l.expression||((l.key_expressions&&l.key_expressions[0])?l.key_expressions[0].expr:'');}
 let lessons=[];
-function lessonBody(l){
-  const paras=l.paragraphs||[];
-  const trans=l.translation||[];
-  const script=paras.map((p,i)=>`<p class="para">${fmt(p)}</p>${trans[i]?`<p class="trans">${esc(trans[i])}</p>`:''}`).join('');
-  const keys=(l.key_expressions&&l.key_expressions.length)?`
-    <div class="sec"><h3>⭐ Key Expressions</h3>
-    ${l.key_expressions.map(k=>`<div class="kexpr"><b>${esc(k.expr)}</b> <span class="mean">— ${esc(k.meaning)}</span><span class="ex">${esc(k.example)}</span></div>`).join('')}
-    </div>`:'';
-  const answers=l.sample_answers||[];
-  const practice=(l.questions&&l.questions.length)?`
-    <div class="sec q"><h3>🗣 영어로 답해보기</h3><ol>
-    ${l.questions.map((q,i)=>{const id=l.date+'-'+i;return `<li>${fmt(q)}
-      <div class="qbtns">
-        ${answers[i]?`<button class="qbtn" onclick="toggleAns('${id}',this)">답변 예시보기</button>`:''}
-        <button class="qbtn" id="rec-${id}" onclick="toggleRec('${id}')">🎙 녹음하기</button>
-      </div>
-      ${answers[i]?`<div class="ans" id="ans-${id}" style="display:none"><b>예시 답변:</b> ${esc(answers[i])}</div>`:''}
-      <div class="myrec" id="my-${id}"></div>
-    </li>`}).join('')}
-    </ol>
-    <p class="note">녹음은 이 기기에만 머물고 서버로 올라가지 않아요.</p></div>`:'';
-  return `<audio controls preload="none" src="${l.audio}"></audio>
-    <details open><summary>스크립트 + 해석</summary>${script}</details>
-    ${keys}${practice}`;
+let curDay=0, curStep=1, showTrans=true;
+
+function statusChip(day,done,open,isToday){
+  let s='';
+  if(isToday)s+='<span class="chip todaychip">오늘의 레슨</span>';
+  if(done)s+='<span class="chip done">✓ Clear</span>';
+  else if(day<=FREE_DAYS)s+='<span class="chip free">무료</span>';
+  else if(!open)s+='<span class="chip lock">🔒 구독 필요</span>';
+  return s;
 }
-function render(){
+function renderProgress(){
   const cleared=new Set(store.cleared);
   const total=lessons.length;
   document.getElementById('progText').innerHTML=
-    `진행 상황: <b>${cleared.size} / ${total}</b> Clear`+(store.paid?'':' · Day 1–2 무료 체험 중');
+    `진행 상황: <b>완료 ${cleared.size} / 전체 ${total}</b>`+(store.paid?'':' · Day 1–2 무료 체험 중');
   document.getElementById('progBar').style.width=(total?Math.round(cleared.size/total*100):0)+'%';
-  document.getElementById('list').innerHTML=lessons.map((l,idx)=>{
+}
+function renderDashboard(){
+  curDay=0;
+  renderProgress();
+  const cleared=new Set(store.cleared);
+  const total=lessons.length;
+  const todayDay=total;
+  const tl=lessons[todayDay-1];
+  const todayOpen=isOpen(todayDay);
+  const todayDone=cleared.has(todayDay);
+  const todayCard=tl?`<a class="today" href="#day/${todayDay}">
+    <span class="tag">📌 오늘의 레슨 · Day ${todayDay} · ${esc(tl.date)}</span>
+    <h2>${esc(topicOf(tl))}</h2>
+    <p>${exprOf(tl)?`오늘의 표현 <b>${esc(exprOf(tl))}</b> · `:''}${todayDone?'✓ Clear 완료했어요. 다시 복습해볼까요?':todayOpen?'눌러서 오늘의 activity를 순서대로 진행하세요.':'🔒 월 9,900원 구독하면 열려요.'}</p>
+  </a>`:'';
+  const cards=lessons.map((l,idx)=>{
     const day=idx+1;
     const open=isOpen(day);
     const done=cleared.has(day);
-    const head=`<div><span class="day">Day ${day}</span>${day<=FREE_DAYS?'<span class="free">무료</span>':''}${l.expression?`<span class="expr">${esc(l.expression)}</span>`:''}</div>
-      <h2>${esc(topicOf(l))}</h2>${done?'<span class="done">✓ Clear</span>':''}`;
-    if(!open){
-      return `<article class="lesson locked">${head}
-        <div class="lockbox"><p>🔒 이 레슨은 월 9,900원 구독 후 하루 한 개씩 열려요.<br>음성 + 스크립트 해석 + Key Expressions + 예시 답변까지 한 묶음이에요.</p>
-        <button class="paybtn" onclick="paywall()">월 9,900원 구독 시작하기</button></div></article>`;
-    }
-    return `<article class="lesson${done?' cleared':''}">${head}${lessonBody(l)}
-      <button class="clearbtn${done?' on':''}" onclick="toggleClear(${day})">${done?'✓ Clear 완료! (다시 누르면 취소)':'오늘 레슨 Clear 하기'}</button>
-    </article>`;
+    const isToday=day===todayDay;
+    return `<a class="card${done?' cleared':''}${open?'':' locked'}${isToday?' istoday':''}" href="#day/${day}">
+      <div><span class="day">Day ${day}</span><span class="date">${esc(l.date)}</span>${statusChip(day,done,open,isToday)}</div>
+      <h3>${esc(topicOf(l))}</h3>
+      ${exprOf(l)?`<span class="expr">${esc(exprOf(l))}</span>`:''}
+      <div class="go">${done?'✓ 완료 · 다시 보기 →':open?'시작하기 →':'🔒 구독하고 열기'}</div>
+    </a>`;
   }).join('');
+  document.getElementById('app').innerHTML=`${todayCard}
+    <p class="note">Day를 선택하면 듣기 → 스크립트 → Key Expressions → 질문 &amp; 말하기 → 완료 순서로 진행할 수 있어요.</p>
+    <div class="grid">${cards}</div>`;
+  window.scrollTo(0,0);
 }
+function stepPanel(l,day){
+  if(curStep===1){
+    return `<h3>🎧 Step 1. 듣기</h3>
+      <p class="hint">먼저 스크립트 없이 Maya와 Sam의 대화를 들어보세요.${exprOf(l)?`<br>오늘의 표현은 <b>${esc(exprOf(l))}</b> 이에요. 대화 속에서 찾아보세요.`:''}</p>
+      <audio controls preload="metadata" src="${esc(l.audio)}"></audio>
+      <p class="note">한 번 듣고, 다음 단계에서 스크립트로 확인하면 훨씬 잘 들려요.</p>`;
+  }
+  if(curStep===2){
+    const paras=l.paragraphs||[];
+    const trans=l.translation||[];
+    const script=paras.map((p,i)=>`<p class="para">${fmt(p)}</p>${showTrans&&trans[i]?`<p class="trans">${esc(trans[i])}</p>`:''}`).join('');
+    return `<h3>📖 Step 2. 스크립트 &amp; 해석</h3>
+      <p class="hint">소리 내어 따라 읽어보세요. 해석은 켜고 끌 수 있어요.</p>
+      <audio controls preload="none" src="${esc(l.audio)}"></audio>
+      <button class="togglebtn${showTrans?' on':''}" onclick="toggleTrans()">${showTrans?'해석 숨기기':'해석 보기'}</button>
+      ${script}`;
+  }
+  if(curStep===3){
+    const keys=(l.key_expressions||[]).map(k=>`<div class="kexpr"><b>${esc(k.expr)}</b> — ${esc(k.meaning)}<span class="ex">${esc(k.example)}</span></div>`).join('');
+    return `<h3>⭐ Step 3. Key Expressions</h3>
+      <p class="hint">오늘 대화의 핵심 표현이에요. 예문까지 소리 내어 읽어보세요.</p>
+      ${keys||'<p class="note">이 레슨에는 Key Expressions가 없어요.</p>'}`;
+  }
+  if(curStep===4){
+    const answers=l.sample_answers||[];
+    const qs=(l.questions||[]).map((q,i)=>{
+      const id=l.date+'-'+i;
+      return `<li>${fmt(q)}
+        <div class="qbtns">
+          ${answers[i]?`<button class="qbtn" onclick="toggleAns('${id}',this)">답변 예시보기</button>`:''}
+          <button class="qbtn" id="rec-${id}" onclick="toggleRec('${id}')">🎙 녹음하기</button>
+        </div>
+        ${answers[i]?`<div class="ans" id="ans-${id}" style="display:none"><b>예시 답변:</b> ${esc(answers[i])}</div>`:''}
+        <div class="myrec" id="my-${id}"></div>
+      </li>`;
+    }).join('');
+    return `<h3>🗣 Step 4. 질문 &amp; 말하기</h3>
+      <p class="hint">질문에 영어로 직접 답해보세요. 녹음해서 내 목소리를 들어볼 수 있어요.</p>
+      <ol class="q">${qs}</ol>
+      <p class="note">녹음은 이 기기에만 머물고 서버로 올라가지 않아요.</p>`;
+  }
+  const done=new Set(store.cleared).has(day);
+  const next=lessons[day];
+  const nextHtml=next?`<a class="nextday" href="#day/${day+1}">다음 레슨 <b>Day ${day+1} · ${esc(topicOf(next))}</b>${isOpen(day+1)?' →':' 🔒 구독하면 열려요'}</a>`
+    :'<p class="note">지금까지 올라온 레슨은 여기까지예요. 내일 새 레슨이 올라와요.</p>';
+  return `<h3>✅ Step 5. 완료</h3>
+    <p class="hint">오늘의 activity를 다 마쳤다면 Clear로 표시하세요.</p>
+    <button class="clearbtn${done?' on':''}" onclick="toggleClear(${day})">${done?'✓ Clear 완료! (다시 누르면 취소)':'오늘 레슨 Clear 하기'}</button>
+    ${nextHtml}
+    <a class="nextday" href="#/">← 대시보드로 돌아가기</a>`;
+}
+function renderDay(day){
+  const l=lessons[day-1];
+  if(!l){location.hash='#/';return;}
+  curDay=day;
+  renderProgress();
+  const open=isOpen(day);
+  const done=new Set(store.cleared).has(day);
+  const isToday=day===lessons.length;
+  const head=`<a class="back" href="#/">← 대시보드</a>
+    <div class="dayhead">
+      <div><span class="day">Day ${day}</span><span class="date">${esc(l.date)}</span>${statusChip(day,done,open,isToday)}</div>
+      <h2>${esc(topicOf(l))}</h2>
+      ${exprOf(l)?`<p style="margin:8px 0 0"><span class="expr">${esc(exprOf(l))}</span></p>`:''}
+    </div>`;
+  if(!open){
+    document.getElementById('app').innerHTML=`${head}
+      <div class="lockbox"><p>🔒 이 레슨은 월 9,900원 구독 후 하루 한 개씩 열려요.<br>
+      듣기 → 스크립트 해석 → Key Expressions → 질문 &amp; 말하기 → 완료까지 한 묶음이에요.</p>
+      <button class="paybtn" onclick="paywall()">월 9,900원 구독 시작하기</button></div>`;
+    window.scrollTo(0,0);
+    return;
+  }
+  const stepBtns=STEPS.map((s,i)=>`<button class="stepbtn${curStep===i+1?' on':''}" onclick="goStep(${i+1})">${i+1}. ${s}</button>`).join('');
+  document.getElementById('app').innerHTML=`${head}
+    <div class="steps">${stepBtns}</div>
+    <div class="panel">${stepPanel(l,day)}</div>
+    <div class="navbtns">
+      <button class="navbtn" onclick="goStep(${curStep-1})" ${curStep===1?'disabled':''}>← 이전</button>
+      <button class="navbtn primary" onclick="goStep(${curStep+1})" ${curStep===STEPS.length?'disabled':''}>다음 →</button>
+    </div>`;
+  window.scrollTo(0,0);
+}
+function goStep(n){
+  if(n<1||n>STEPS.length)return;
+  curStep=n;
+  renderDay(curDay);
+}
+function toggleTrans(){showTrans=!showTrans;renderDay(curDay);}
 function toggleClear(day){
   const c=new Set(store.cleared);
   c.has(day)?c.delete(day):c.add(day);
   store.cleared=[...c];
-  render();
+  renderDay(curDay);
 }
 function toggleAns(id,btn){
   const el=document.getElementById('ans-'+id);
@@ -160,10 +284,9 @@ async function toggleRec(id){
   recorder.onstop=()=>{
     const blob=new Blob(recChunks,{type:recorder.mimeType||'audio/webm'});
     const url=URL.createObjectURL(blob);
-    document.getElementById('my-'+id).innerHTML=
-      '<div class="note">내 녹음 들어보기</div><audio controls src="'+url+'"></audio>';
-    btn.textContent='🎙 다시 녹음하기';
-    btn.classList.remove('rec');
+    const box=document.getElementById('my-'+id);
+    if(box)box.innerHTML='<div class="note">내 녹음 들어보기</div><audio controls src="'+url+'"></audio>';
+    if(btn){btn.textContent='🎙 다시 녹음하기';btn.classList.remove('rec');}
     recStream.getTracks().forEach(t=>t.stop());
     recorder=null;recId=null;
   };
@@ -174,14 +297,21 @@ async function toggleRec(id){
 function paywall(){
   alert('결제 기능은 준비 중이에요. 곧 열릴 예정입니다!');
 }
+function route(){
+  const m=location.hash.match(/^#day\/(\d+)$/);
+  if(m){
+    const day=parseInt(m[1],10);
+    if(day!==curDay)curStep=1;
+    renderDay(day);
+  }else{
+    renderDashboard();
+  }
+}
+window.addEventListener('hashchange',route);
 fetch('lessons.json').then(r=>r.json()).then(d=>{
   lessons=[...d].sort((a,b)=>a.date<b.date?-1:1);
-  render();
+  route();
 });
 </script>
-<footer style="max-width:760px;margin:40px auto 24px;padding:20px;border-top:1px solid #ddd;color:#555;font-size:14px;line-height:1.7">
-<nav><a href="terms.html">이용약관</a> · <a href="privacy.html"><b>개인정보처리방침</b></a> · <a href="refund.html">환불정책</a></nav>
-<p>상호: 수하니 · 대표자: 김중혁<br>사업자등록번호: 648-02-01969 · 통신판매업 신고번호: 통신판매업 신고 준비 중<br>사업장 주소: 서울특별시 양천구 목동로 230, 104동 101호(목동, 목동현대아이파크)<br>전화: 010-9256-7998 · 이메일: yonhee.yu@gmail.com<br>개인정보 보호책임자: 유연희 · 호스팅사업자: Vercel Inc.</p>
-</footer>
 </body>
 </html>
