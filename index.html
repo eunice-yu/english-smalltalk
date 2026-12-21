@@ -5,91 +5,115 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily English Small Talk — 하루 한 개, Day별 레슨</title>
 <style>
-:root{--bg:#faf7f2;--card:#fff;--ink:#2b2620;--muted:#8a7f72;--accent:#c96f4a;--line:#eadfd2;--soft:#fdf6ee;--green:#4a7c59}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink)}
-header{padding:28px 20px 8px;max-width:880px;margin:auto}
-h1{margin:0;font-size:28px}header p{color:var(--muted);margin:6px 0 14px;line-height:1.55}
-.progress{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
-.bar{height:10px;background:var(--soft);border-radius:999px;overflow:hidden;margin-top:8px}
-.bar i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s}
-main{max-width:880px;margin:auto;padding:10px 20px 60px}
-.note{color:var(--muted);font-size:14px;line-height:1.55}
-.today{display:block;background:linear-gradient(135deg,#fdf0e4,#fbe3d3);border:1px solid #efcfb4;border-radius:16px;padding:18px;margin:14px 0;text-decoration:none;color:var(--ink)}
-.today .tag{font-size:13px;font-weight:800;color:var(--accent)}
-.today h2{margin:6px 0 4px;font-size:20px;line-height:1.4}
-.today p{margin:0;color:var(--muted);line-height:1.55}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);position:relative;transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--accent);transform:translateY(-1px)}
-.card.cleared{border-color:#cfe0d4;background:#fbfefc}
-.card.locked{background:#fdfaf6}
-.card.istoday{border-color:var(--accent);box-shadow:0 0 0 2px #f3d9c8}
-.day{font-weight:800;color:var(--accent)}
-.date{color:var(--muted);font-size:13px;margin-left:6px}
-.chip{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:6px;vertical-align:1px}
-.chip.free{background:#e8f2ea;color:var(--green)}
-.chip.lock{background:#f1e7db;color:var(--muted)}
+:root{--bg:#f3f4f8;--card:#fff;--ink:#17171c;--muted:#8b8b96;--accent:#5b5bd6;--accent2:#8b5cf6;--line:#ececf1;--soft:#f4f4fa;--green:#22a06b;--shadow:0 6px 24px rgba(23,23,40,.07);--radius:20px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);letter-spacing:-.01em}
+.appbar{position:sticky;top:0;z-index:20;background:rgba(243,244,248,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.appbar-in{max-width:640px;margin:auto;padding:16px 20px 10px;display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 6px 16px rgba(91,91,214,.35)}
+.appbar h1{margin:0;font-size:17px;font-weight:800}
+.appbar .sub{font-size:12px;color:var(--muted);margin-top:1px}
+.wrap{max-width:640px;margin:auto;padding:6px 16px 110px}
+.hero{background:linear-gradient(135deg,#4f46c8,#7c5cd6 60%,#9b6dd6);color:#fff;border-radius:24px;padding:22px 20px;box-shadow:0 14px 32px rgba(79,70,200,.32);margin:10px 0 14px}
+.hero h2{margin:0 0 6px;font-size:21px;line-height:1.35;font-weight:800}
+.hero p{margin:0;font-size:13.5px;line-height:1.6;opacity:.88}
+.progress{background:var(--card);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin:0 0 14px;font-size:14px}
+.bar{height:8px;background:var(--soft);border-radius:999px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:999px;transition:width .4s}
+.note{color:var(--muted);font-size:13.5px;line-height:1.6}
+.today{display:block;background:var(--card);border-radius:24px;padding:20px;margin:0 0 16px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);border:1.5px solid #e3e0fb}
+.today .tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:linear-gradient(90deg,var(--accent),var(--accent2));padding:4px 11px;border-radius:999px}
+.today h2{margin:12px 0 6px;font-size:19px;line-height:1.4;font-weight:800}
+.today p{margin:0;color:var(--muted);line-height:1.6;font-size:14px}
+.today p b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:block;background:var(--card);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
+.card:active{transform:scale(.985)}
+.card.cleared{background:#f2fbf6}
+.card.istoday{outline:1.5px solid #cfc9f5}
+.day{font-weight:800;color:var(--accent);font-size:13px;letter-spacing:.02em}
+.chip{display:inline-block;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;margin-left:6px;vertical-align:1px}
+.chip.free{background:#e6f6ee;color:var(--green)}
+.chip.lock{background:var(--soft);color:var(--muted)}
 .chip.done{background:var(--green);color:#fff}
 .chip.todaychip{background:var(--accent);color:#fff}
-.card h3{margin:8px 0 6px;font-size:16px;line-height:1.45}
-.expr{display:inline-block;background:#f7e8dd;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
-.card .go{margin-top:12px;font-size:14px;font-weight:700;color:var(--accent)}
+.card h3{margin:8px 0 8px;font-size:15.5px;line-height:1.45;font-weight:700}
+.expr{display:inline-block;background:#efedfd;color:var(--accent);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700}
+.card .go{margin-top:12px;font-size:13.5px;font-weight:800;color:var(--accent)}
 .card.locked .go{color:var(--muted)}
-.back{display:inline-block;color:var(--accent);font-weight:700;text-decoration:none;margin:6px 0 12px}
-.dayhead{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
-.dayhead h2{margin:8px 0 0;font-size:21px;line-height:1.4}
-.steps{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
-.stepbtn{flex:1 1 auto;padding:10px 6px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
-.stepbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.panel h3{margin:0 0 6px;font-size:18px}
-.panel .hint{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 14px}
+.back{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-weight:800;text-decoration:none;margin:8px 0 12px;font-size:14px}
+.dayhead{background:var(--card);border-radius:24px;padding:20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.dayhead h2{margin:10px 0 0;font-size:20px;line-height:1.4;font-weight:800}
+.steps{display:flex;gap:6px;margin:12px 0;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.stepbtn{flex:0 0 auto;padding:9px 14px;border:none;background:var(--card);color:var(--muted);border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:var(--shadow);font-family:inherit}
+.stepbtn.on{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.panel{background:var(--card);border-radius:24px;padding:22px 20px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 6px;font-size:17px;font-weight:800}
+.panel .hint{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 14px}
 audio{width:100%;margin:6px 0 10px}
-.para{line-height:1.65;margin:14px 0 2px}.para b{color:var(--accent)}
-.trans{line-height:1.6;margin:2px 0 12px;color:var(--muted);font-size:15px}
-.sec{background:var(--soft);border-radius:12px;padding:12px 16px;margin-top:14px}
-.kexpr{margin:12px 0;line-height:1.55}
+.para{line-height:1.7;margin:16px 0 2px;font-size:15.5px}.para b{color:var(--accent)}
+.trans{line-height:1.65;margin:2px 0 12px;color:var(--muted);font-size:14.5px}
+.kexpr{background:var(--soft);border-radius:16px;padding:14px 16px;margin:10px 0;line-height:1.55;font-size:15px}
 .kexpr b{color:var(--accent)}
-.kexpr .ex{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+.kexpr .ex{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
 .q{margin:0;padding-left:22px}
-.q li{margin:16px 0;line-height:1.55}
-.ans{color:var(--muted);font-size:15px;margin-top:6px;line-height:1.6}
-.ans b{color:var(--green);font-weight:600}
-.qbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.qbtn{padding:8px 14px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;font-size:14px;font-weight:600;cursor:pointer}
-.qbtn.rec{background:#c0392b;border-color:#c0392b;color:#fff}
+.q li{margin:18px 0;line-height:1.6;font-size:15.5px}
+.ans{background:#f2fbf6;border-radius:14px;padding:12px 14px;color:#3c4a42;font-size:14.5px;margin-top:8px;line-height:1.65}
+.ans b{color:var(--green)}
+.qbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.qbtn{padding:9px 15px;border:none;background:#efedfd;color:var(--accent);border-radius:999px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.qbtn.rec{background:#e5484d;color:#fff}
 .myrec{margin-top:8px}.myrec audio{width:100%}
 .navbtns{display:flex;gap:10px;margin-top:14px}
-.navbtn{flex:1;padding:14px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
-.navbtn.primary{background:var(--accent);color:#fff}
-.navbtn:disabled{opacity:.35;cursor:default}
-.clearbtn{width:100%;padding:15px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:12px;font-size:17px;font-weight:800;cursor:pointer}
-.clearbtn.on{background:var(--green);border-color:var(--green);color:#fff}
-.nextday{display:block;margin-top:14px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink);line-height:1.55}
+.navbtn{flex:1;padding:15px;border:none;background:var(--card);color:var(--accent);border-radius:16px;font-size:15px;font-weight:800;cursor:pointer;box-shadow:var(--shadow);font-family:inherit}
+.navbtn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 10px 24px rgba(91,91,214,.35)}
+.navbtn:disabled{opacity:.35;cursor:default;box-shadow:none}
+.clearbtn{width:100%;padding:16px;border:none;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-radius:16px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 24px rgba(91,91,214,.35)}
+.clearbtn.on{background:var(--green);box-shadow:0 10px 24px rgba(34,160,107,.3)}
+.nextday{display:block;margin-top:12px;background:var(--soft);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);line-height:1.55;font-size:14.5px}
 .nextday b{color:var(--accent)}
-.lockbox{background:var(--soft);border:1px dashed #e3cdb8;border-radius:12px;padding:22px 16px;text-align:center}
-.lockbox p{margin:4px 0 14px;color:var(--muted);line-height:1.6}
-.paybtn{display:inline-block;padding:13px 28px;background:var(--accent);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
-.togglebtn{padding:8px 16px;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;margin-bottom:6px}
+.lockbox{background:var(--card);border-radius:24px;padding:28px 20px;text-align:center;box-shadow:var(--shadow)}
+.lockbox p{margin:4px 0 16px;color:var(--muted);line-height:1.65;font-size:14.5px}
+.paybtn{display:inline-block;padding:15px 30px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border:none;border-radius:16px;font-size:15.5px;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 24px rgba(91,91,214,.35)}
+.togglebtn{padding:9px 16px;border:none;background:#efedfd;color:var(--accent);border-radius:999px;font-size:13.5px;font-weight:700;cursor:pointer;margin-bottom:6px;font-family:inherit}
 .togglebtn.on{background:var(--accent);color:#fff}
-footer{max-width:760px;margin:40px auto 24px;padding:20px;border-top:1px solid #ddd;color:#555;font-size:14px;line-height:1.7}
+footer{max-width:640px;margin:0 auto;padding:8px 20px 110px;color:var(--muted);font-size:12.5px;line-height:1.75}
+footer nav{margin-bottom:8px;font-size:13px}
+footer a{color:var(--ink);text-decoration:none;font-weight:600}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar-in{max-width:640px;margin:auto;display:flex}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 7px;text-decoration:none;color:var(--muted);font-size:11px;font-weight:700;background:none;border:none;cursor:pointer;font-family:inherit}
+.tab .ic{font-size:20px;line-height:1}
+.tab.on{color:var(--accent)}
 </style>
 </head>
 <body>
-<header>
-<h1>☕ Daily English Small Talk</h1>
-<p>Maya &amp; Sam의 매일 영어 대화. <b>Day 1, Day 2는 무료</b>로 열려 있어요.<br>
-월 9,900원 구독하면 하루에 한 개씩 새 레슨이 열리고, 끝낸 레슨은 Clear로 표시할 수 있어요.</p>
+<div class="appbar"><div class="appbar-in">
+<div class="logo">☕</div>
+<div><h1>Daily English Small Talk</h1><div class="sub">Maya &amp; Sam의 매일 영어 대화</div></div>
+</div></div>
+<div class="wrap">
+<div class="hero">
+<h2>하루 한 개,<br>영어 스몰톡</h2>
+<p>Day 1·2는 무료예요. 월 9,900원 구독하면 하루에 한 개씩 새 레슨이 열리고, 끝낸 레슨은 Clear로 표시할 수 있어요.</p>
+</div>
 <div class="progress" id="progressBox">
   <span id="progText">불러오는 중…</span>
   <div class="bar"><i id="progBar" style="width:0%"></i></div>
 </div>
-</header>
 <main id="app"><p class="note">불러오는 중…</p></main>
+</div>
 <footer>
 <nav><a href="terms.html">이용약관</a> · <a href="privacy.html"><b>개인정보처리방침</b></a> · <a href="refund.html">환불정책</a></nav>
 <p>상호: 수하니 · 대표자: 김중혁<br>사업자등록번호: 648-02-01969 · 통신판매업 신고번호: 통신판매업 신고 준비 중<br>사업장 주소: 서울특별시 양천구 목동로 230, 104동 101호(목동, 목동현대아이파크)<br>전화: 010-9256-7998 · 이메일: yonhee.yu@gmail.com<br>개인정보 보호책임자: 유연희 · 호스팅사업자: Vercel Inc.</p>
 </footer>
+<nav class="tabbar"><div class="tabbar-in">
+<a class="tab" id="tabHome" href="#/"><span class="ic">🏠</span>대시보드</a>
+<a class="tab" id="tabToday" href="#/"><span class="ic">📌</span>오늘의 레슨</a>
+<button class="tab" id="tabSub" onclick="paywall()"><span class="ic">✨</span>구독</button>
+</div></nav>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
@@ -138,7 +162,7 @@ function renderDashboard(){
   const todayOpen=isOpen(todayDay);
   const todayDone=cleared.has(todayDay);
   const todayCard=tl?`<a class="today" href="#day/${todayDay}">
-    <span class="tag">📌 오늘의 레슨 · Day ${todayDay} · ${esc(tl.date)}</span>
+    <span class="tag">📌 오늘의 레슨 · Day ${todayDay}</span>
     <h2>${esc(topicOf(tl))}</h2>
     <p>${exprOf(tl)?`오늘의 표현 <b>${esc(exprOf(tl))}</b> · `:''}${todayDone?'✓ Clear 완료했어요. 다시 복습해볼까요?':todayOpen?'눌러서 오늘의 activity를 순서대로 진행하세요.':'🔒 월 9,900원 구독하면 열려요.'}</p>
   </a>`:'';
@@ -148,7 +172,7 @@ function renderDashboard(){
     const done=cleared.has(day);
     const isToday=day===todayDay;
     return `<a class="card${done?' cleared':''}${open?'':' locked'}${isToday?' istoday':''}" href="#day/${day}">
-      <div><span class="day">Day ${day}</span><span class="date">${esc(l.date)}</span>${statusChip(day,done,open,isToday)}</div>
+      <div><span class="day">Day ${day}</span>${statusChip(day,done,open,isToday)}</div>
       <h3>${esc(topicOf(l))}</h3>
       ${exprOf(l)?`<span class="expr">${esc(exprOf(l))}</span>`:''}
       <div class="go">${done?'✓ 완료 · 다시 보기 →':open?'시작하기 →':'🔒 구독하고 열기'}</div>
@@ -220,7 +244,7 @@ function renderDay(day){
   const isToday=day===lessons.length;
   const head=`<a class="back" href="#/">← 대시보드</a>
     <div class="dayhead">
-      <div><span class="day">Day ${day}</span><span class="date">${esc(l.date)}</span>${statusChip(day,done,open,isToday)}</div>
+      <div><span class="day">Day ${day}</span>${statusChip(day,done,open,isToday)}</div>
       <h2>${esc(topicOf(l))}</h2>
       ${exprOf(l)?`<p style="margin:8px 0 0"><span class="expr">${esc(exprOf(l))}</span></p>`:''}
     </div>`;
@@ -297,7 +321,17 @@ async function toggleRec(id){
 function paywall(){
   alert('결제 기능은 준비 중이에요. 곧 열릴 예정입니다!');
 }
+function updateTabs(){
+  const today=lessons.length;
+  const t=document.getElementById('tabToday');
+  if(t&&today)t.href='#day/'+today;
+  const isDay=/^#day\//.test(location.hash);
+  const isToday=location.hash==='#day/'+today;
+  document.getElementById('tabHome').classList.toggle('on',!isDay);
+  if(t)t.classList.toggle('on',isToday);
+}
 function route(){
+  updateTabs();
   const m=location.hash.match(/^#day\/(\d+)$/);
   if(m){
     const day=parseInt(m[1],10);
