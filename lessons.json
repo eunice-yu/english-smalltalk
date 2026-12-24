@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "크리스마스이브의 조용한 밤",
+  "expression": "wind down",
+  "audio": "audio/2026-12-24-smalltalk.mp3",
+  "paragraphs": [
+   "안녕 Yonhee, 목요일 영어 스몰톡이야. 오늘은 크리스마스이브에 Maya가 고양이 Miso를 챙기고, 조용히 하루를 마무리하는 이야기를 해. 오늘의 표현은 **\"wind down\"** — \"긴장을 풀고 천천히 쉬는 모드로 들어가다\"는 뜻이야. 바쁜 하루나 한 해의 끝에서 속도를 늦출 때 자주 써.",
+   "**Maya:** Sam, it is Christmas Eve, my laptop is closed, and I am officially winding down. I even put my phone on silent, which might be a personal record.",
+   "**Sam:** I am impressed. Usually you are still wrapping presents at midnight and texting me, \"Quick question, do we have any tape?\"",
+   "**Maya:** Not this year. The presents are wrapped, the cards are sent, and I fed Miso at six o'clock sharp, just like Mrs. Lee asked. He looked at me like I was five minutes late, even though I was not.",
+   "**Sam:** Miso has very high standards. Did he at least let you sit down, or did he supervise the whole visit?",
+   "**Maya:** He supervised, of course. Then he curled up by the window and fell asleep while I was telling him about my day. I think that means we are friends now.",
+   "**Sam:** Or it means your stories are excellent sleeping pills. So what does the rest of your Christmas Eve look like?",
+   "**Maya:** Very quiet, in a good way. I made a pot of tomato soup, I have gingerbread cookies from you, and I am going to video-call my parents after dinner. My mom will probably show me the tree from three different angles.",
+   "**Sam:** That sounds perfect. I am heading to my parents' place tomorrow morning, so tonight I am just packing a bag and trying not to forget the gifts. Last year I left my dad's present on my kitchen table.",
+   "**Maya:** Please check twice this time. And take a photo of the bag before you leave, so future Sam cannot panic on the train.",
+   "**Sam:** Future Sam thanks you. Honestly, though, I like this slower Christmas Eve. No rushing around, no last-minute shopping. Just lights on the tree and nowhere to be.",
+   "**Maya:** Me too. I think that is the best part of winding down. The year has been busy, and tonight I do not need to fix anything or plan anything. I can just enjoy the quiet.",
+   "**Sam:** Well, enjoy it properly. Soup, cookies, a blanket, and that holiday movie you watch every year even though you know every line.",
+   "**Maya:** Every single line. Merry Christmas, Sam. Text me when you get to your parents' place tomorrow, and give your mom a hug from me.",
+   "**Sam:** Will do. Merry Christmas, Maya. Now go wind down like a professional.",
+   "오늘도 영어로 답해봐. 틀려도 괜찮아, 부드럽게 고쳐줄게."
+  ],
+  "questions": [
+   "How do you like to wind down on Christmas Eve or at the end of a busy year?",
+   "Do you prefer a quiet holiday at home, or a big celebration with lots of people?",
+   "Is there a holiday movie, song, or food that you come back to every year?"
+  ],
+  "has_text": true,
+  "translation": [
+   "",
+   "Sam, 크리스마스이브야. 노트북은 닫았고, 나 이제 공식적으로 쉬는 모드로 들어가는 중이야. 휴대폰까지 무음으로 해놨는데, 이건 내 개인 기록일지도 몰라.",
+   "대단한데. 평소에는 자정까지 선물 포장하면서 나한테 '급한 질문, 우리 테이프 있어?'라고 문자하잖아.",
+   "올해는 아니야. 선물은 다 포장했고, 카드도 보냈고, Lee 아주머니가 부탁하신 대로 6시 정각에 Miso 밥도 줬어. 늦지도 않았는데, Miso는 내가 5분 늦은 것처럼 쳐다보더라.",
+   "Miso는 기준이 아주 높지. 앉을 수는 있게 해줬어, 아니면 방문 내내 감독했어?",
+   "당연히 감독했지. 그러더니 창가에 몸을 말고, 내가 하루 얘기를 하는 동안 잠들었어. 이제 우리는 친구가 된 것 같아.",
+   "아니면 네 얘기가 훌륭한 수면제라는 뜻이겠지. 그래서 크리스마스이브 나머지는 어떻게 보낼 거야?",
+   "아주 조용하게, 좋은 의미로. 토마토 수프 한 냄비를 만들었고, 네가 준 진저브레드 쿠키도 있고, 저녁 먹고 부모님이랑 영상통화할 거야. 엄마는 아마 트리를 세 가지 각도에서 보여주실 거야.",
+   "완벽하네. 나는 내일 아침 부모님 댁에 가서, 오늘 밤은 가방 싸면서 선물 잊지 않으려고 노력 중이야. 작년에는 아빠 선물을 주방 식탁에 두고 갔거든.",
+   "이번에는 두 번 확인해. 그리고 나가기 전에 가방 사진도 찍어둬. 그래야 미래의 Sam이 기차에서 당황하지 않지.",
+   "미래의 Sam이 고맙대. 솔직히, 이렇게 느긋한 크리스마스이브가 좋아. 뛰어다니는 것도, 막판 쇼핑도 없이. 트리 불빛만 있고, 갈 곳도 없고.",
+   "나도 그래. 그게 천천히 쉬는 모드로 들어가는 것의 가장 좋은 부분인 것 같아. 올해는 바빴고, 오늘 밤은 아무것도 고치거나 계획할 필요가 없어. 그냥 조용함을 즐기면 돼.",
+   "그럼 제대로 즐겨. 수프, 쿠키, 담요, 그리고 대사를 다 외우면서도 매년 보는 그 크리스마스 영화까지.",
+   "대사 하나하나 다 외워. 메리 크리스마스, Sam. 내일 부모님 댁에 도착하면 문자하고, 엄마한테 내 대신 안아드려.",
+   "그럴게. 메리 크리스마스, Maya. 이제 전문가처럼 푹 쉬어.",
+   ""
+  ],
+  "key_expressions": [
+   {
+    "expr": "wind down",
+    "meaning": "긴장을 풀고 천천히 쉬는 모드로 들어가다.",
+    "example": "After a busy week, I like to wind down with a cup of tea and a good book."
+   },
+   {
+    "expr": "put my phone on silent",
+    "meaning": "휴대폰을 무음으로 해두다.",
+    "example": "I put my phone on silent during dinner so I could relax."
+   },
+   {
+    "expr": "six o'clock sharp",
+    "meaning": "6시 정각에, 딱 6시에.",
+    "example": "Please be here at six o'clock sharp."
+   },
+   {
+    "expr": "nowhere to be",
+    "meaning": "갈 곳도, 해야 할 일도 없는 상태.",
+    "example": "On Sunday morning, I love having nowhere to be."
+   },
+   {
+    "expr": "in a good way",
+    "meaning": "좋은 의미로.",
+    "example": "The house was quiet, in a good way."
+   }
+  ],
+  "sample_answers": [
+   "At the end of a busy year, I like to wind down slowly. I make something warm to drink, put my phone away, and enjoy a quiet evening at home.",
+   "I prefer a quiet holiday at home with a few people I love. Big celebrations are fun sometimes, but they can be a little tiring.",
+   "There is a holiday movie I watch every year, even though I know most of the lines. It just does not feel like Christmas without it."
+  ]
+ },
+ {
   "date": "2026-12-23",
   "title": "연휴 전 마지막 마무리",
   "expression": "tie up loose ends",
